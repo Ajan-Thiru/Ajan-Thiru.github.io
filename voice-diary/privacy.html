@@ -9,7 +9,7 @@
 <body>
   <main>
     <h1>Privacy policy</h1>
-    <p class="meta">Voice Diary and Voice Diary Cloud (Android). Effective 16 December 2026.</p>
+    <p class="meta">Voice Diary and Voice Diary Local (Android). Effective 16 December 2026.</p>
 
     <p class="lead">Your diary stays yours. The apps send nothing to the developer, and the developer runs no servers.</p>
 
@@ -28,25 +28,26 @@
       <li><strong>Microphone:</strong> used only while you are recording an entry.</li>
       <li><strong>Notifications:</strong> to show that a recording is running.</li>
       <li><strong>Fingerprint:</strong> only if you turn on fingerprint unlock. The fingerprint never leaves your phone's secure hardware.</li>
-      <li><strong>Internet:</strong> Voice Diary Cloud only, and only to talk to Google Drive. The offline Voice Diary app does not have this permission.</li>
+      <li><strong>Internet:</strong> Voice Diary only, and only to talk to Google Drive. Voice Diary Local, the offline app, does not have this permission.</li>
     </ul>
 
-    <h2>Google Drive backup (Voice Diary Cloud only)</h2>
+    <h2>Google Drive backup (Voice Diary only, not Voice Diary Local)</h2>
     <p>Drive backup is optional and works only after you connect a Google account in the app's settings.</p>
     <ul>
       <li><strong>Access requested:</strong> only Google's <code>drive.appdata</code> permission ("see, create, and delete its own configuration data in your Google Drive"). The app cannot see, open or change any of your other Drive files.</li>
       <li><strong>What is uploaded:</strong> encrypted backup files made on your phone, into a hidden app folder in your Drive. They are encrypted with a backup key that only your backup passphrase can unlock. Google can see how many files there are, their sizes and when they were uploaded, but not what is in them. The developer never receives them.</li>
-      <li><strong>What the app reads from Google:</strong> the email address of the connected account, to show you which account is connected, and the list of its own backup files.</li>
+      <li><strong>Which phone owns a backup:</strong> the backup is labelled with a random number that the app makes when it is installed, so that once you restore it on a new phone, the old phone stops changing it. The number says nothing about you or your phone, and Google can see it.</li>
+      <li><strong>What the app reads from Google:</strong> the email address of the connected account, to show you which account is connected, and the list of its own backup files. When you restore a backup on a new phone, the app downloads those files and decrypts them on the phone with your backup passphrase.</li>
       <li><strong>What the app keeps on your phone:</strong> the email address of the connected account, so backups can run in the background. Sign-in tokens are kept by Google Play services, not by the app.</li>
       <li>Your use of Google Drive is also covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
     </ul>
-    <p>Voice Diary Cloud's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Voice Diary's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2>Deleting your data</h2>
     <ul>
-      <li><strong>On your phone:</strong> Settings → Delete all in the app, or uninstall the app. In Voice Diary Cloud, Delete all also disconnects your Google account and asks whether to delete your Drive backup too. If you choose that, it is deleted as soon as the phone is online.</li>
-      <li><strong>Google access:</strong> Disconnect in the app's settings, or remove Voice Diary Cloud at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-      <li><strong>Backups in Drive:</strong> on drive.google.com, open Settings → Manage apps → Voice Diary Cloud → Options → Delete hidden app data.</li>
+      <li><strong>On your phone:</strong> Settings → Delete all in the app, or uninstall the app. In Voice Diary, Delete all also disconnects your Google account and asks whether to delete your Drive backup too. If you choose that, it is deleted as soon as the phone is online.</li>
+      <li><strong>Google access:</strong> Disconnect in the app's settings, or remove Voice Diary at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+      <li><strong>Backups in Drive:</strong> on drive.google.com, open Settings → Manage apps → Voice Diary → Options → Delete hidden app data.</li>
     </ul>
 
     <h2>Changes</h2>
